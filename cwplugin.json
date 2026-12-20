@@ -1,0 +1,13 @@
+{
+  "id": "com.rinlit.makenotificationdynamicagain",
+  "name": "让通知再次灵动！(Make Notification Dynamic Again!)",
+  "version": "0.1.0",
+  "api_version": "~=0.7.0",
+  "entry": "main.py",
+  "author": "RinLit",
+  "description": "让通知再次灵动（MNDA）：把 Windows 系统通知转发为 Class Widgets 灵动通知，支持应用管理、真实图标与时长、遵循勿扰模式。",
+  "url": "https://github.com/RinLit-233-shiroko/cw-make-notification-dynamic-again",
+  "readme": "README.md",
+  "icon": "icon.png",
+  "tag_ids": []
+}

@@ -1,0 +1,30 @@
+[project]
+name = "com-rinlit-makenotificationdynamicagain"
+version = "0.1.0"
+description = "让通知再次灵动——通知转发"
+authors = [
+    {name = "RinLit"},
+]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "class-widgets-sdk",
+    "wintoastlistener>=1.0.0; sys_platform == 'win32'",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = [
+    "main",
+    "plugin_config",
+    "notification_rules",
+    "listener_windows",
+    "apps_windows",
+    "dnd_windows",
+    "win_app_info",
+    "win_com",
+]
