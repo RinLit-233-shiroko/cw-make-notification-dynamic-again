@@ -42,7 +42,7 @@ except ImportError:  # pragma: no cover - 宿主外单独运行时回退
 
     logger = logging.getLogger("cw.make_notification_dynamic_again")
 
-PLUGIN_ID = "com.rinlit.makenotificationdynamicagain"
+PLUGIN_ID = "com.rinlit.make-notification-dynamic-again"
 PROVIDER_ID = "com.rinlit.systemnotify"
 PROVIDER_NAME = "让通知再次灵动！"
 SETTINGS_QML = "qml/settings.qml"

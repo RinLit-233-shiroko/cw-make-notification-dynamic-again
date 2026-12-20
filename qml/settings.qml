@@ -12,7 +12,7 @@ FluentPage {
     spacing: 4
     title: qsTr("让通知再次灵动！")
 
-    property string pluginId: "com.rinlit.makenotificationdynamicagain"
+    property string pluginId: "com.rinlit.make-notification-dynamic-again"
     property var backend: typeof PluginBackendBridge !== "undefined"
                           ? PluginBackendBridge.get_backend(pluginId) : null
     property bool systemSupported: true
