@@ -10,6 +10,9 @@ jobs:
     # 插件依赖 Windows 专属库（wintoastlistener → pywin32 308，仅支持 Python ≤3.13），
     # 因此必须在 Windows + Python 3.12 环境下打包，否则 sys_platform=='win32' 的依赖会被跳过。
     runs-on: windows-latest
+    env:
+      PYTHONUTF8: 1
+      PYTHONIOENCODING: utf-8
     defaults:
       run:
         shell: bash
